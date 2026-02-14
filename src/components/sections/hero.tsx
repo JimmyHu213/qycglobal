@@ -19,14 +19,14 @@ export default function Hero() {
           <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link
               href="/issuers"
-              className="inline-flex items-center gap-2 bg-gold text-white font-body text-sm font-semibold tracking-wide px-8 py-3.5 rounded-sm transition-colors duration-200 hover:bg-gold-light cursor-pointer"
+              className="inline-flex items-center gap-2 bg-gold text-navy font-body text-sm font-semibold tracking-wide px-8 py-3.5 rounded-sm transition-colors duration-200 hover:bg-gold-light cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
             >
               For Issuers
               <ArrowRight size={16} />
             </Link>
             <Link
               href="/investors"
-              className="inline-flex items-center gap-2 border border-navy text-navy font-body text-sm font-semibold tracking-wide px-8 py-3.5 rounded-sm transition-colors duration-200 hover:bg-navy hover:text-white cursor-pointer"
+              className="inline-flex items-center gap-2 border border-navy text-navy font-body text-sm font-semibold tracking-wide px-8 py-3.5 rounded-sm transition-colors duration-200 hover:bg-navy hover:text-white cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
             >
               For Investors
               <ArrowRight size={16} />

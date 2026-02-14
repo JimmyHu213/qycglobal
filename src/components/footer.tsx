@@ -45,7 +45,7 @@ export default function Footer() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="font-body text-sm text-slate transition-colors duration-200 hover:text-white"
+                      className="font-body text-sm text-slate transition-colors duration-200 hover:text-white cursor-pointer"
                     >
                       {link.label}
                     </Link>

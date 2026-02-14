@@ -96,7 +96,7 @@ export default function IssuersPage() {
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-gold text-white font-body text-sm font-semibold tracking-wide px-8 py-3.5 rounded-sm transition-colors duration-200 hover:bg-gold-light cursor-pointer"
+              className="inline-flex items-center gap-2 bg-gold text-navy font-body text-sm font-semibold tracking-wide px-8 py-3.5 rounded-sm transition-colors duration-200 hover:bg-gold-light cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
             >
               Start Your Tokenization
               <ArrowRight size={16} />
@@ -163,7 +163,7 @@ export default function IssuersPage() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 bg-navy text-white font-body text-sm font-semibold tracking-wide px-8 py-3.5 rounded-sm transition-colors duration-200 hover:bg-navy-mid cursor-pointer"
+            className="inline-flex items-center gap-2 bg-navy text-white font-body text-sm font-semibold tracking-wide px-8 py-3.5 rounded-sm transition-colors duration-200 hover:bg-navy-mid cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
           >
             Schedule a Consultation
             <ArrowRight size={16} />

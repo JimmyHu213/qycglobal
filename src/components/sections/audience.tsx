@@ -65,7 +65,7 @@ export default function Audience() {
               </ul>
               <Link
                 href={audience.href}
-                className="inline-flex items-center gap-2 font-body text-sm font-semibold text-gold transition-colors duration-200 hover:text-gold-light cursor-pointer"
+                className="inline-flex items-center gap-2 font-body text-sm font-semibold text-gold transition-colors duration-200 hover:text-gold-light cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
               >
                 {audience.cta}
                 <ArrowRight size={16} />

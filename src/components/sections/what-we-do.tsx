@@ -44,7 +44,7 @@ export default function WhatWeDo() {
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="group bg-white rounded-sm border border-off-white p-8 transition-all duration-300 hover:border-gold-pale hover:shadow-lg cursor-pointer"
+              className="group bg-white rounded-sm border border-off-white p-8 transition-all duration-300 hover:border-gold-pale hover:shadow-lg"
             >
               <feature.icon
                 size={32}

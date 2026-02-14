@@ -38,11 +38,9 @@ export default function Navbar() {
             width={48}
             height={48}
             priority
-            className={`transition-all duration-300 ${scrolled ? "brightness-0" : ""}`}
+            className="brightness-0"
           />
-          <span className={`font-display text-lg font-semibold tracking-wide transition-colors duration-300 ${
-            scrolled ? "text-navy" : "text-navy"
-          }`}>
+          <span className="font-display text-lg font-semibold tracking-wide text-navy">
             QYC Global
           </span>
         </Link>
@@ -53,7 +51,7 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="font-body text-sm font-medium text-slate transition-colors duration-200 hover:text-navy"
+              className="font-body text-sm font-medium text-slate transition-colors duration-200 hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
             >
               {link.label}
             </Link>
@@ -64,7 +62,7 @@ export default function Navbar() {
         <div className="hidden md:block">
           <Link
             href="/contact"
-            className="font-body text-sm font-semibold tracking-wide bg-gold text-white px-6 py-2.5 rounded-sm transition-colors duration-200 hover:bg-gold-light cursor-pointer"
+            className="font-body text-sm font-semibold tracking-wide bg-gold text-navy px-6 py-2.5 rounded-sm transition-colors duration-200 hover:bg-gold-light cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
           >
             Get Started
           </Link>
@@ -73,7 +71,7 @@ export default function Navbar() {
         {/* Mobile Menu Button */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="text-navy md:hidden cursor-pointer"
+          className="text-navy md:hidden cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}
@@ -88,7 +86,7 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className="block py-3 font-body text-sm font-medium text-slate transition-colors hover:text-navy"
+              className="block py-3 font-body text-sm font-medium text-slate transition-colors hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
             >
               {link.label}
             </Link>
@@ -96,7 +94,7 @@ export default function Navbar() {
           <Link
             href="/contact"
             onClick={() => setMobileOpen(false)}
-            className="mt-3 block text-center font-body text-sm font-semibold tracking-wide bg-gold text-white px-6 py-2.5 rounded-sm transition-colors duration-200 hover:bg-gold-light"
+            className="mt-3 block text-center font-body text-sm font-semibold tracking-wide bg-gold text-navy px-6 py-2.5 rounded-sm transition-colors duration-200 hover:bg-gold-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
           >
             Get Started
           </Link>
