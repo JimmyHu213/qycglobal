@@ -15,5 +15,12 @@
 	"observability": {
 		"enabled": true
 	},
-	"upload_source_maps": true
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "qycglobal-waitlist",
+			"database_id": "aa33116e-c74a-4580-bc9f-d306d564adb0"
+		}
+	]
 }
