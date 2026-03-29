@@ -23,11 +23,10 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
           ? "bg-white/95 backdrop-blur-sm shadow-sm"
           : "bg-transparent"
-      }`}
+        }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
         {/* Logo */}
@@ -41,7 +40,7 @@ export default function Navbar() {
             className="brightness-0"
           />
           <span className="font-display text-lg font-semibold tracking-wide text-navy">
-            QYC Global
+            Quantum Yield Capital
           </span>
         </Link>
 

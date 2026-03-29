@@ -10,7 +10,8 @@ export default function Hero() {
             Institutional-Grade Tokenization
           </p>
           <h1 className="font-display text-[clamp(36px,5vw,64px)] font-light leading-[1.1] text-navy mb-6">
-            Unlock the Future of{" "}
+            Unlock the Future of
+            <br />
             <span className="text-gold">Real-World Assets</span>
           </h1>
           <p className="font-body text-lg leading-relaxed text-slate max-w-2xl mx-auto mb-10">

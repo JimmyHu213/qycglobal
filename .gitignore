@@ -207,4 +207,5 @@ next-env.d.ts
 .idea/
 *.swp
 *.swo
+.claude
 QYCtoolkit

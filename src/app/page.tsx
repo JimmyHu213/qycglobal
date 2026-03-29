@@ -1,5 +1,5 @@
 import Hero from "@/components/sections/hero";
-import TrustedBy from "@/components/sections/trusted-by";
+
 import WhatWeDo from "@/components/sections/what-we-do";
 import HowItWorks from "@/components/sections/how-it-works";
 import KeyMetrics from "@/components/sections/key-metrics";
@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <TrustedBy />
+
       <WhatWeDo />
       <HowItWorks />
       <KeyMetrics />

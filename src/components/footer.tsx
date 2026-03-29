@@ -32,6 +32,14 @@ export default function Footer() {
             <p className="mt-4 font-body text-sm leading-relaxed text-slate">
               Bridging traditional finance and digital assets through institutional-grade tokenization.
             </p>
+            <div className="mt-4 space-y-2">
+              <a href="tel:+61430067311" className="block font-body text-sm text-slate transition-colors hover:text-white">
+                +61 430 067 311
+              </a>
+              <a href="mailto:unhappybanking@gmail.com" className="block font-body text-sm text-slate transition-colors hover:text-white">
+                unhappybanking@gmail.com
+              </a>
+            </div>
           </div>
 
           {/* Link Columns */}

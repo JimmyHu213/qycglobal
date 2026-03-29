@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Target, Eye, Shield } from "lucide-react";
+import { ArrowRight, Target, Eye, Shield, Phone, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About | Quantum Yield Capital",
@@ -102,6 +102,36 @@ export default function AboutPage() {
                 <p className="font-body text-sm leading-relaxed text-slate">{v.description}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section className="bg-white py-20 lg:py-28">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="mx-auto max-w-2xl text-center mb-12">
+            <p className="font-body text-xs font-semibold uppercase tracking-[3px] text-gold mb-4">
+              Get in Touch
+            </p>
+            <h2 className="font-display text-[clamp(28px,4vw,44px)] font-light text-navy">
+              Reach Out to Us
+            </h2>
+          </div>
+          <div className="mx-auto flex max-w-md flex-col items-center gap-6">
+            <a
+              href="tel:+61430067311"
+              className="flex items-center gap-3 font-body text-base text-navy transition-colors hover:text-gold"
+            >
+              <Phone size={20} strokeWidth={1.5} className="text-gold" />
+              +61 430 067 311
+            </a>
+            <a
+              href="mailto:unhappybanking@gmail.com"
+              className="flex items-center gap-3 font-body text-base text-navy transition-colors hover:text-gold"
+            >
+              <Mail size={20} strokeWidth={1.5} className="text-gold" />
+              unhappybanking@gmail.com
+            </a>
           </div>
         </div>
       </section>
